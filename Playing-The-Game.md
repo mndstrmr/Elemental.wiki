@@ -23,12 +23,21 @@ To Pause the game press _Shift + P_ - Items can be placed but the items will not
 ## Selecting an Element
 
 Acid - a
+
 Bomb - b
+
 Fire - f
+
 Lava - l
+
 Oil - o
+
 Powder - p (This is also the default particle)
+
 Rock - r (Can't be broken)
+
 Stone - s
+
 Tree - t
+
 Water - w
