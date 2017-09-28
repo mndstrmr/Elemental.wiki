@@ -43,3 +43,5 @@ Tree - t
 Water - w
 
 Wind - x
+
+Cloud - c
