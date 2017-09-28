@@ -41,3 +41,5 @@ Stone - s
 Tree - t
 
 Water - w
+
+Wind - x
